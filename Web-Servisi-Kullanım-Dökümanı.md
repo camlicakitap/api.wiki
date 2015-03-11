@@ -218,10 +218,22 @@ Bir kitaba ait detayları verir.
 
 `POST /kitap/bilgi`
 
-Sistemdeki kitapların geneli hakkında bilgiler verir.
+Sistemdeki kitapların geneli hakkında bilgiler verir. Şimdilik sistemdeki kitap sayısını verir.
 
 ### Parametreler
 
- * `kitap_id` parametresi gönderilebilir, Ör: `17`
+ * `yayinevi_ids` Birden fazla yayınevi numarası aralarında `,` kullanılarak berlilenebilir. Zorunlu değildir.
+ * `q` Arama kelimesidir. Kitap isimlerinde `%q%` şeklinde arama yapmak için. Zorunlu değildir.
+ * `yazar_id` Yazarın kitapları isteniyorsa ilgili yazarın numarası. Zorunlu değildir.
+ * `kategori_id` Bir kategoriye ait kitaplar isteniyorsa. Zorunlu değildir.
 
 ### Sonuç
+
+```
+{
+    "sonuc": 1,
+    "bilgi": {
+        "adet": 1116
+    }
+}
+```
