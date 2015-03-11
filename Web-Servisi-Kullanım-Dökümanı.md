@@ -237,3 +237,50 @@ Sistemdeki kitapların geneli hakkında bilgiler verir. Şimdilik sistemdeki kit
     }
 }
 ```
+
+## Yazar Liste Servisi
+
+`POST /yazar/liste`
+
+Yazarların listesini almak için kullanılan servistir.
+
+### Parametreler
+ * `yayinevi_ids` Birden fazla yayınevi numarası aralarında `,` kullanılarak berlilenebilir. Zorunlu değildir.
+ * `siralama_key` Bu bilgiye göre sonuçlar sıralanabilir. Boş geçilirse `id` bilgisine göre sıralanır. Olabilecek değerler: `yazar_adi` (yazar adına göre sıralar)
+ * `siralama_value` Bu bilgiye göre `a-z` şeklinde ya da `z-a` şeklinde sıralama yapar. Muhtemel değerler: `asc` ya da `desc`
+ * `baslangic` Sonuçları sorgularken başlangıç sırası. Varsayılan olarak `0` dır. 
+ * `adet` Kaç adet sonuç alınacak. En az `1`, en fazla `100` olabilir.
+
+### Sonuç
+
+```
+{
+    "sonuc": 1,
+    "kayitlar": [
+        {
+            "id": 1,
+            "adi": "Komisyon",
+            "radi": "komisyon",
+            "kitap_sayisi": 212
+        },
+        {
+            "id": 2,
+            "adi": "Heyet",
+            "radi": "heyet",
+            "kitap_sayisi": 104
+        },
+        {
+            "id": 5,
+            "adi": "Oruç Beğ",
+            "radi": "oruc-beg",
+            "kitap_sayisi": 1
+        },
+        {
+            "id": 6,
+            "adi": "Seyyid Muradi Reis",
+            "radi": "seyyid-muradi-reis",
+            "kitap_sayisi": 1
+        }
+    ]
+}
+```
