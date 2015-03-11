@@ -297,6 +297,7 @@ Bir yazara ait detayları verir.
 
 ### Sonuç
 
+```
 {
     "sonuc": 1,
     "kayit": {
@@ -306,3 +307,4 @@ Bir yazara ait detayları verir.
         "hakkinda": null
     }
 }
+```
