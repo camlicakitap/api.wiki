@@ -12,9 +12,9 @@ Tüm gönderimlerde `hash` isimli parametreyi göndermeniz gerekmektedir. Bu par
 
 ## Kategori Liste Servisi
 
-Sistemde yer alan kategorileri almak için kullanılır. Kategoriler 2 seviyelidir. Hiyerarşik olarak verilir. Yayınevevleri parametresi isteğe bağlıdır ve tanımlanmazsa tüm kategoriler alınacaktır. Yayınevleri parametresi tanımlanırsa sadece ilgili yayınevlerine göre çalışır.
-
 `POST /kategori/liste`
+
+Sistemde yer alan kategorileri almak için kullanılır. Kategoriler 2 seviyelidir. Hiyerarşik olarak verilir. Yayınevevleri parametresi isteğe bağlıdır ve tanımlanmazsa tüm kategoriler alınacaktır. Yayınevleri parametresi tanımlanırsa sadece ilgili yayınevlerine göre çalışır.
 
 Parametreler
 `yayinevi_ids` Yayınevi numaraları aralarında `,` kullanılarak gönderilir.
@@ -61,5 +61,26 @@ Sonuç
             "alt_kategoriler": []
         }
     ]
+}
+```
+
+## Kategori Detay Servisi
+
+`POST /kategori/detay`
+
+Bir kategoriye ait detayları verir.
+
+Parametreler
+`kategori_id` parametresi gönderilebilir, Ör: `3`
+
+Sonuç
+```
+{
+    "sonuc": 1,
+    "kayit": {
+        "id": 3,
+        "adi": "Dini Kitaplar",
+        "radi": "dini-kitaplar"
+    }
 }
 ```
