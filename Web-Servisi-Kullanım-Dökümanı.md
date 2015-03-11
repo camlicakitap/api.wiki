@@ -84,3 +84,19 @@ Bir kategoriye ait detayları verir.
     }
 }
 ```
+
+## Kitap Liste Servisi
+
+`POST /kitap/liste`
+
+Kitapların listesini almak için kullanılan servistir.
+
+### Parametreler
+`yayinevi_ids` Birden fazla yayınevi numarası aralarında `,` kullanılarak berlilenebilir. Zorunlu değildir.
+`q` Arama kelimesidir. Kitap isimlerinde `%q%` şeklinde arama yapmak için. Zorunlu değildir.
+`yazar_id` Yazarın kitapları isteniyorsa ilgili yazarın numarası. Zorunlu değildir.
+`kategori_id` Bir kategoriye ait kitaplar isteniyorsa. Zorunlu değildir.
+`siralama_key` Bu bilgiye göre sonuçlar sıralanabilir. Boş geçilirse `id` bilgisine göre sıralanır. Olabilecek değerler: `kitap_adi` (kitap adına göre sıralar)
+`siralama_value` Bu bilgiye göre `a-z` şeklinde ya da `z-a` şeklinde sıralama yapar. Muhtemel değerler: `asc` ya da `desc`
+`baslangic` Sonuçları sorgularken başlangıç sırası. Varsayılan olarak `0` dır. 
+`adet` Kaç adet sonuç alınacak. En az `1`, en fazla `100` olabilir.
