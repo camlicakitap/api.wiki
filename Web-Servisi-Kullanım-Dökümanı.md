@@ -284,3 +284,25 @@ Yazarların listesini almak için kullanılan servistir.
     ]
 }
 ```
+
+## Yazar Detay Servisi
+
+`POST /yazar/detay`
+
+Bir yazara ait detayları verir.
+
+### Parametreler
+
+ * `yazar_id` parametresi gönderilebilir, Ör: `5`
+
+### Sonuç
+
+{
+    "sonuc": 1,
+    "kayit": {
+        "id": 5,
+        "adi": "Oruç Beğ",
+        "radi": "oruc-beg",
+        "hakkinda": null
+    }
+}
