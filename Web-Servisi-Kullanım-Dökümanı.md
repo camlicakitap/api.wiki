@@ -308,3 +308,24 @@ Bir yazara ait detayları verir.
     }
 }
 ```
+
+## Yazar Bilgi Servisi
+
+`POST /yazar/bilgi`
+
+Sistemdeki yazarların geneli hakkında bilgiler verir. Şimdilik sistemdeki yazar sayısını verir.
+
+### Parametreler
+
+ * `yayinevi_ids` Birden fazla yayınevi numarası aralarında `,` kullanılarak berlilenebilir. Zorunlu değildir.
+
+### Sonuç
+
+```
+{
+    "sonuc": 1,
+    "bilgi": {
+        "adet": 544
+    }
+}
+```
