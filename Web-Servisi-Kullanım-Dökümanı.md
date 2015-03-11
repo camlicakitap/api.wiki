@@ -17,9 +17,9 @@ Tüm gönderimlerde `hash` isimli parametreyi göndermeniz gerekmektedir. Bu par
 Sistemde yer alan kategorileri almak için kullanılır. Kategoriler 2 seviyelidir. Hiyerarşik olarak verilir. Yayınevevleri parametresi isteğe bağlıdır ve tanımlanmazsa tüm kategoriler alınacaktır. Yayınevleri parametresi tanımlanırsa sadece ilgili yayınevlerine göre çalışır.
 
 ### Parametreler
-`yayinevi_ids` Yayınevi numaraları aralarında `,` kullanılarak gönderilir.
-Ör: `17,26`
-Boş geçilebilir, bu durumda tüm kategoriler listelenir
+
+ * `yayinevi_ids` Yayınevi numaraları aralarında `,` kullanılarak gönderilir.
+Ör: `17,26` Boş geçilebilir, bu durumda tüm kategoriler listelenir
 
 ### Sonuç
 ```
@@ -71,7 +71,8 @@ Boş geçilebilir, bu durumda tüm kategoriler listelenir
 Bir kategoriye ait detayları verir.
 
 ### Parametreler
-`kategori_id` parametresi gönderilebilir, Ör: `3`
+
+ * `kategori_id` parametresi gönderilebilir, Ör: `3`
 
 ### Sonuç
 ```
@@ -168,7 +169,8 @@ Kitapların listesini almak için kullanılan servistir.
 Bir kitaba ait detayları verir.
 
 ### Parametreler
-`kitap_id` parametresi gönderilebilir, Ör: `17`
+
+ * `kitap_id` parametresi gönderilebilir, Ör: `17`
 
 ### Sonuç
 
@@ -211,3 +213,15 @@ Bir kitaba ait detayları verir.
     }
 }
 ```
+
+## Kitap Bilgi Servisi
+
+`POST /kitap/bilgi`
+
+Sistemdeki kitapların geneli hakkında bilgiler verir.
+
+### Parametreler
+
+ * `kitap_id` parametresi gönderilebilir, Ör: `17`
+
+### Sonuç
