@@ -16,12 +16,12 @@ Tüm gönderimlerde `hash` isimli parametreyi göndermeniz gerekmektedir. Bu par
 
 Sistemde yer alan kategorileri almak için kullanılır. Kategoriler 2 seviyelidir. Hiyerarşik olarak verilir. Yayınevevleri parametresi isteğe bağlıdır ve tanımlanmazsa tüm kategoriler alınacaktır. Yayınevleri parametresi tanımlanırsa sadece ilgili yayınevlerine göre çalışır.
 
-Parametreler
+### Parametreler
 `yayinevi_ids` Yayınevi numaraları aralarında `,` kullanılarak gönderilir.
 Ör: `17,26`
 Boş geçilebilir, bu durumda tüm kategoriler listelenir
 
-Sonuç
+### Sonuç
 ```
 {
     "sonuc": 1,
@@ -70,10 +70,10 @@ Sonuç
 
 Bir kategoriye ait detayları verir.
 
-Parametreler
+### Parametreler
 `kategori_id` parametresi gönderilebilir, Ör: `3`
 
-Sonuç
+### Sonuç
 ```
 {
     "sonuc": 1,
