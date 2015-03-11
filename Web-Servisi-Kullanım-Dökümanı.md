@@ -14,5 +14,5 @@ Sistemde yer alan kategorileri almak için kullanılır. Kategoriler 2 seviyelid
 
 Parametreler
 `yayinevi_ids` Yayınevi numaraları aralarında `,` kullanılarak gönderilir.
-Ör: 17,26
+Ör: `17,26`
 Boş geçilebilir, bu durumda tüm kategoriler listelenir
