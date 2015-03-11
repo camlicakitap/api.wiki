@@ -160,3 +160,54 @@ Kitapların listesini almak için kullanılan servistir.
     ]
 }
 ```
+
+## Kitap Detay Servisi
+
+`POST /kitap/detay`
+
+Bir kitaba ait detayları verir.
+
+### Parametreler
+`kitap_id` parametresi gönderilebilir, Ör: `17`
+
+### Sonuç
+
+```
+{
+    "sonuc": 1,
+    "kayit": {
+        "id": 17,
+        "adi": "Hicaz Vilayet Salnâmesi (H. 1303 - M. 1886)",
+        "radi": "hicaz-vilayet-salnamesi-h-1303-m-1886",
+        "sayfa": "438",
+        "stok_bilgisi": "Var",
+        "boyut": "16 x 23 cm; Ciltli",
+        "isbn": "9944-905-55-8",
+        "detay": "Coğrafya literatüründe, Arabistan Yarımadası'nda Kızıldeniz'in doğu sahili boyunca uzanan ve Haremeyn ile mîkât mekânlarını ihtiva eden bölge Hicaz ismiyle geçer.\n\nOsmanlı idârî taksimatında ise Mekke-i Mükerreme, Medîne-i Münevvere ve Cidde sancakları ile bunlara bağlı kaza ve nâhiyelerden oluşan ve doğudan Necid, batıdan Kızıldeniz, güneyden Asîr sancağı, kuzeyden Kudüs sancağı ve Arîş, Akabe muhafızlıkları ile çevrili bölgeye Hicaz Vilâyeti adı verilmektedir.\n\nHicaz Vilâyeti ile alakalı kütüphanelerimizde ve arşivlerimizde çok kıymetli kaynaklar bulunmaktadır. Bu kaynakların en mühimlerinden biri de bizzat Hicaz vâliliği tarafından neşredilen Hicaz Vilâyet Salnâmeleridir. Osmanlı Devleti'nin en mühim vilâyetlerinden biri olan Hicaz Vilâyeti vâliliği de 1301, 1303, 1305, 1306 ve 1309 tarihlerine ait olmak üzere beş adet salnâme neşretmiştir. \n\nÇamlıca Basım Yayın olarak neşre hazırladığımız 1303 (1886) tarihli Hicaz Vilâyet Salnâmesi adlı eserimizle Mekke-i Mükerreme ve Medîne-i Münevvere'yi yakından tanıyacak; Osmanlı'nın Kâbe-i Muazzama ve Ravza-i Mutahhara'ya göstermiş olduğu büyük hürmet ve tâzimi, bu mübârek beldelere yaptığı hizmetleri ve Peygamber Efendimiz ve Ashâb-ı Kirâm'a olan hassâsiyetini görmüş olacaksınız. Osmanlıca tıpkıbasımını da koyduğumuz bu güzide eserin faydalı olmasını temenni ediyoruz.\n\n- XVI + 208 + 204 (Tıpkıbasım) Sayfa",
+        "resim_uzantisi": "jpg",
+        "liste_fiyati": 23,
+        "uye_fiyati": "18.40",
+        "kategori": {
+            "id": 18,
+            "adi": "Kaynak Eserler",
+            "radi": "kaynak-eserler"
+        },
+        "dil": {
+            "id": 1,
+            "adi": "Türkçe"
+        },
+        "yazarlar": [
+            {
+                "id": 15,
+                "adi": "Selman Soydemir",
+                "radi": "selman-soydemir"
+            },
+            {
+                "id": 47,
+                "adi": "Osman Doğan",
+                "radi": "osman-dogan"
+            }
+        ]
+    }
+}
+```
