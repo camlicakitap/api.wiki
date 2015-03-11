@@ -8,4 +8,11 @@ Tüm gönderim isteklerinde `POST` metodu kullanılmaktadır. Cevaplar ise `JSON
 
 ## Kategori Liste Servisi
 
-Sistemde yer alan kategorileri almak için kullanılır. Kategoriler 2 seviyelidir. Hiyerarşik olarak verilir. Yayınevi parametresi isteğe bağlıdır ve tanımlanmazsa tüm kategoriler alınacaktır. Yayınevi tanımlan
+Sistemde yer alan kategorileri almak için kullanılır. Kategoriler 2 seviyelidir. Hiyerarşik olarak verilir. Yayınevevleri parametresi isteğe bağlıdır ve tanımlanmazsa tüm kategoriler alınacaktır. Yayınevleri parametresi tanımlanırsa sadece ilgili yayınevlerine göre çalışır.
+
+`POST /kategori/liste`
+
+Parametreler
+`yayinevi_ids` Yayınevi numaraları aralarında `,` kullanılarak gönderilir.
+Ör: 17,26
+Boş geçilebilir, bu durumda tüm kategoriler listelenir
