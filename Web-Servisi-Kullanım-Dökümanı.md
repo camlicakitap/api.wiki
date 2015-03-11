@@ -100,3 +100,63 @@ Kitapların listesini almak için kullanılan servistir.
  * `siralama_value` Bu bilgiye göre `a-z` şeklinde ya da `z-a` şeklinde sıralama yapar. Muhtemel değerler: `asc` ya da `desc`
  * `baslangic` Sonuçları sorgularken başlangıç sırası. Varsayılan olarak `0` dır. 
  * `adet` Kaç adet sonuç alınacak. En az `1`, en fazla `100` olabilir.
+
+### Sonuç
+
+```
+{
+    "sonuc": 1,
+    "kayitlar": [
+        {
+            "id": 17,
+            "adi": "Hicaz Vilayet Salnâmesi (H. 1303 - M. 1886)",
+            "radi": "hicaz-vilayet-salnamesi-h-1303-m-1886",
+            "resim_uzantisi": "jpg",
+            "liste_fiyati": 23,
+            "uye_fiyati": "18.40",
+            "yazarlar": [
+                {
+                    "id": 15,
+                    "adi": "Selman Soydemir",
+                    "radi": "selman-soydemir"
+                },
+                {
+                    "id": 47,
+                    "adi": "Osman Doğan",
+                    "radi": "osman-dogan"
+                }
+            ]
+        },
+        {
+            "id": 21,
+            "adi": "Sultan Abdülhamid Han'a Yapılan Suikastin Perde Arkası",
+            "radi": "sultan-abdulhamid-han-a-yapilan-suikastin-perde-arkasi",
+            "resim_uzantisi": "jpg",
+            "liste_fiyati": 12,
+            "uye_fiyati": "9.60",
+            "yazarlar": [
+                {
+                    "id": 19,
+                    "adi": "Harun Tuncer",
+                    "radi": "harun-tuncer"
+                }
+            ]
+        },
+        {
+            "id": 22,
+            "adi": "Barbaros Hayreddin Paşa'nın Hatıraları",
+            "radi": "barbaros-hayreddin-pasa-nin-hatiralari",
+            "resim_uzantisi": "jpg",
+            "liste_fiyati": 12,
+            "uye_fiyati": "9.60",
+            "yazarlar": [
+                {
+                    "id": 6,
+                    "adi": "Seyyid Muradi Reis",
+                    "radi": "seyyid-muradi-reis"
+                }
+            ]
+        }
+    ]
+}
+```
